@@ -38,7 +38,7 @@ personal-resume-website/
 The purpose of this project is to build an online professional portfolio that helps recruiters and others learn about my education, skills, projects, and experience.
 
 ## Author
-**Mallika**
+**Pavan R**
 
 ## License
 This project is created for educational and personal portfolio purposes.
